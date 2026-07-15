@@ -1,5 +1,5 @@
 import "../../styles/WhyChooseUs.css";
-import whyChooseUs from "../../data/whyChooseUs";
+import whyChooseUs from "../../data/WhyChooseUs";
 
 function WhyChooseUs() {
   return (
