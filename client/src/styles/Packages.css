@@ -1,0 +1,56 @@
+.packages {
+    background: #000;
+    color: white;
+    padding: 100px 60px;
+}
+
+.packages h2 {
+    text-align: center;
+    color: #d4af37;
+    font-size: 42px;
+    margin-bottom: 60px;
+}
+
+.package-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.package-card {
+    background: #111;
+    border: 1px solid #d4af37;
+    border-radius: 15px;
+    padding: 30px;
+    width: 320px;
+}
+
+.package-card h3 {
+    text-align: center;
+    color: #d4af37;
+    margin-bottom: 25px;
+}
+
+.package-card p {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    font-size: 18px;
+}
+
+.package-card ul {
+    padding-left: 20px;
+    margin-bottom: 25px;
+}
+
+.package-card li {
+    margin-bottom: 12px;
+}
+
+.package-card strong {
+    display: block;
+    margin-top: 25px;
+    text-align: center;
+    color: #d4af37;
+}

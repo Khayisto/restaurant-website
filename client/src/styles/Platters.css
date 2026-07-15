@@ -1,0 +1,111 @@
+.platters {
+
+    background: #0a0a0a;
+
+    color: white;
+
+    padding: 100px 60px;
+
+}
+
+.platters h2 {
+
+    text-align: center;
+
+    font-size: 42px;
+
+    color: #d4af37;
+
+    margin-bottom: 60px;
+
+}
+
+.platter-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+
+    gap: 30px;
+
+}
+
+.platter-card {
+
+    background: #111;
+
+    border: 1px solid #d4af37;
+
+    border-radius: 15px;
+
+    padding: 30px;
+
+    transition: 0.3s;
+
+}
+
+.platter-card:hover {
+
+    transform: translateY(-8px);
+
+}
+
+.platter-card h3 {
+
+    color: #d4af37;
+
+    margin-bottom: 15px;
+
+}
+
+.platter-card p {
+
+    line-height: 1.7;
+
+}
+
+.prices {
+
+    margin-top: 20px;
+
+    margin-bottom: 25px;
+
+}
+
+.prices p {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    margin-bottom: 12px;
+
+}
+
+.platter-card button {
+
+    width: 100%;
+
+    padding: 15px;
+
+    background: #d4af37;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 30px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+.platter-card button:hover {
+
+    background: white;
+
+    color: black;
+
+}

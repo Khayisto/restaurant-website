@@ -1,0 +1,113 @@
+.hero {
+    min-height: 100vh;
+    background: #0b0b0b;
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    padding: 40px 20px;
+
+    position: relative;
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.hero-tagline {
+    color: #D4AF37;
+    font-size: 22px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 70px;
+    margin-bottom: 25px;
+    letter-spacing: 4px;
+}
+
+.hero-description {
+    font-size: 22px;
+    color: #cfcfcf;
+    line-height: 1.8;
+    margin-bottom: 45px;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.primary-btn {
+    background: #D4AF37;
+    color: black;
+    text-decoration: none;
+    padding: 16px 36px;
+    border-radius: 40px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.primary-btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+.secondary-btn {
+    border: 2px solid #D4AF37;
+    color: #D4AF37;
+    text-decoration: none;
+    padding: 16px 36px;
+    border-radius: 40px;
+    transition: 0.3s;
+}
+
+.secondary-btn:hover {
+    background: #D4AF37;
+    color: black;
+}
+
+.scroll-indicator {
+    position: absolute;
+    bottom: 30px;
+    color: #D4AF37;
+    font-size: 18px;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(12px);
+    }
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero-description {
+        font-size: 18px;
+    }
+
+    .hero-tagline {
+        font-size: 18px;
+    }
+}
